@@ -4,6 +4,14 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DirectoryService.Domain", "
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{AAD88623-3073-4920-A36D-3BB9F21B2925}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DirectoryService.Presentation", "src\DirectoryService.Presentation\DirectoryService.Presentation.csproj", "{35839EC1-9241-47E6-9014-C0353F7ABF8B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{2343AE9F-87BB-4B8E-B9F8-13A8E85DCEA8}"
+	ProjectSection(SolutionItems) = preProject
+		Directory.Build.props = Directory.Build.props
+		.editorconfig = .editorconfig
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -14,8 +22,13 @@ Global
 		{BFAE0B84-B932-4360-AD81-A642DD9DA938}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{BFAE0B84-B932-4360-AD81-A642DD9DA938}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{BFAE0B84-B932-4360-AD81-A642DD9DA938}.Release|Any CPU.Build.0 = Release|Any CPU
+		{35839EC1-9241-47E6-9014-C0353F7ABF8B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35839EC1-9241-47E6-9014-C0353F7ABF8B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35839EC1-9241-47E6-9014-C0353F7ABF8B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35839EC1-9241-47E6-9014-C0353F7ABF8B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{BFAE0B84-B932-4360-AD81-A642DD9DA938} = {AAD88623-3073-4920-A36D-3BB9F21B2925}
+		{35839EC1-9241-47E6-9014-C0353F7ABF8B} = {AAD88623-3073-4920-A36D-3BB9F21B2925}
 	EndGlobalSection
 EndGlobal
