@@ -6,12 +6,14 @@ public class Position
 {
     private List<DepartmentPosition> _positionDepartments = [];
     
-    public Position(Guid? id, PositionName name, PositionDescription description)
+    public Position(
+        Guid? id, 
+        PositionName name, 
+        PositionDescription description)
     {
         Id = id ?? Guid.NewGuid();
         Name = name;
         Description = description;
-        
         IsActive = true;
         CreatedAt = DateTime.UtcNow;
         UpdatedAt = CreatedAt;

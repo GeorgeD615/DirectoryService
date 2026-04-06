@@ -6,7 +6,11 @@ public class Location
 {
     private List<DepartmentLocation> _locationDepartments = [];
     
-    public Location(Guid? id, LocationName name, LocationAddress address, LocationTimezone timezone)
+    public Location(
+        Guid? id, 
+        LocationName name, 
+        LocationAddress address, 
+        LocationTimezone timezone)
     {
         Id = id ?? Guid.NewGuid();
         Name = name;
