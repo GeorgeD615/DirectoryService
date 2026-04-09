@@ -1,13 +1,15 @@
 ﻿namespace DirectoryService.Domain.Entities;
 
+public record DepartmentPositionId(Guid Value);
+
 public class DepartmentPosition
 {
     public DepartmentPosition(
-        Guid? id, 
-        Guid departmentId, 
-        Guid positionId)
+        DepartmentPositionId id, 
+        DepartmentId departmentId, 
+        PositionId positionId)
     {
-        Id = id ?? Guid.NewGuid();
+        Id = id;
         DepartmentId = departmentId;
         PositionId = positionId;
     }
@@ -15,9 +17,9 @@ public class DepartmentPosition
     // EF CORE
     private DepartmentPosition() { }
     
-    public Guid Id { get; }
+    public DepartmentPositionId Id { get; }
     
-    public Guid DepartmentId { get; private set; }
+    public DepartmentId DepartmentId { get; private set; }
     
-    public Guid PositionId { get; private set; }
+    public PositionId PositionId { get; private set; }
 }

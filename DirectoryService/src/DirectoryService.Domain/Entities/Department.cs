@@ -2,6 +2,8 @@
 
 namespace DirectoryService.Domain.Entities;
 
+public record DepartmentId(Guid Value);
+
 public class Department
 {
     private List<Department> _children = [];
@@ -9,12 +11,12 @@ public class Department
     private List<DepartmentPosition> _departmentPositions = [];
     
     public Department(
-        Guid? id, 
+        DepartmentId id, 
         DepartmentName name, 
         DepartmentIdentifier identifier, 
         Department? parent)
     {
-        Id = id ?? Guid.NewGuid();
+        Id = id;
         Name = name;
         Identifier = identifier;
         Parent = parent;
@@ -29,13 +31,13 @@ public class Department
     // EF CORE
     private Department() { }
     
-    public Guid Id { get; }
+    public DepartmentId Id { get; }
 
     public DepartmentName Name { get; private set; }
 
     public DepartmentIdentifier Identifier { get; private set; }
 
-    public Guid? ParentId { get; private set; }
+    public DepartmentId? ParentId { get; private set; }
     
     public Department? Parent { get; private set; }
 

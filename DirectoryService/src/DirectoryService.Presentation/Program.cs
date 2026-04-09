@@ -1,8 +1,13 @@
+using DirectoryService.Infrastructure.Postgres;
 using Microsoft.OpenApi;
 
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddOpenApi();
+
+builder.Services.AddScoped<DirectoryServiceDbContext>(_ => 
+    new DirectoryServiceDbContext(builder.Configuration.GetConnectionString("DirectoryServiceDbContext")!)
+);
 
 builder.Services.AddSwaggerGen(options =>
 {

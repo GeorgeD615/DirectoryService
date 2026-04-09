@@ -2,16 +2,18 @@
 
 namespace DirectoryService.Domain.Entities;
 
+public record PositionId(Guid Value);
+
 public class Position
 {
     private List<DepartmentPosition> _positionDepartments = [];
     
     public Position(
-        Guid? id, 
+        PositionId id, 
         PositionName name, 
         PositionDescription description)
     {
-        Id = id ?? Guid.NewGuid();
+        Id = id;
         Name = name;
         Description = description;
         IsActive = true;
@@ -22,7 +24,7 @@ public class Position
     // EF CORE
     private Position() { }
     
-    public Guid Id { get; }
+    public PositionId Id { get; }
     
     public PositionName Name { get; private set; }
     

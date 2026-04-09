@@ -2,17 +2,19 @@
 
 namespace DirectoryService.Domain.Entities;
 
+public record LocationId(Guid Value);
+
 public class Location
 {
     private List<DepartmentLocation> _locationDepartments = [];
     
     public Location(
-        Guid? id, 
+        LocationId id, 
         LocationName name, 
         LocationAddress address, 
         LocationTimezone timezone)
     {
-        Id = id ?? Guid.NewGuid();
+        Id = id;
         Name = name;
         Address = address;
         Timezone = timezone;
@@ -24,7 +26,7 @@ public class Location
     // EF CORE
     private Location() { }
     
-    public Guid Id { get; }
+    public LocationId Id { get; }
     
     public LocationName Name { get; private set; }
     
